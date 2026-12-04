@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-30T10:47:47.020Z",
+  "environment": "localhost loopback (NOT WAN)",
+  "results": {
+    "seed_health": {
+      "ok": true,
+      "encrypted_response": true
+    },
+    "identities": {
+      "hub1_account": "hub1_k3b3z7nuwtb6cqj433zkh2c55m6yaiv6nptzixiyqduoastdc6zq",
+      "hub2_account": "hub1_56bnzawslkntz736hovbswf6sak3jge4jxgi4jhkvmsququ5zqua"
+    },
+    "auto_discovery_via_seed": {
+      "hub1_peers": 0,
+      "hub1_state": "OFFLINE",
+      "hub1_bs_state": "WAITING_FOR_FIRST_PEER",
+      "hub1_dir_err": null,
+      "hub1_dir_reg_err": null,
+      "hub2_peers": 0,
+      "hub2_fed_peers": 0
+    },
+    "live_sync": {
+      "synced_public_post": false,
+      "followers_post_leaked_to_hub2": false,
+      "hub2_public_feed_count": 0,
+      "hub2_p2p_peers": 0,
+      "hub2_fed_events_received": 0
+    },
+    "offline_recovery_and_tombstone": {
+      "caught_up_and_tombstoned": false,
+      "offline_post_present": false,
+      "deleted_post_removed": true
+    },
+    "cross_hub_dm": {
+      "send_status": 409,
+      "bob_decrypted_on_hub2": false
+    },
+    "federated_search": {
+      "status": 200,
+      "state": "offline",
+      "items_found": 0,
+      "sources": {
+        "queried": 0,
+        "ok": 0,
+        "failed": 0,
+        "skipped_open": 0,
+        "throttled": 0,
+        "rejected_items": 0
+      }
+    },
+    "private_isolation": {
+      "switch_status": 200,
+      "network_mode": "private",
+      "disconnected_community_peers": 0,
+      "hub1_sync_rejected_code": "Peer not found"
+    }
+  }
+}

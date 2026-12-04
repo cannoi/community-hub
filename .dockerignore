@@ -1,0 +1,12 @@
+node_modules
+.git
+solohost
+*.zip
+.env
+.env.*
+artifacts
+data
+.venv
+coverage
+__MACOSX
+*.log

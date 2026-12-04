@@ -1,0 +1,2 @@
+{"docs":1000,"replicated_ms":8789,"docs_per_sec":114,"replicas_identical":true,"catchup_rounds":0,"catchup_ms":41,"rss_mb":187,"disk_mb_primary":10.4,"disk_mb_replica":9.4,"bytes_per_doc_replica":9837,"oplog_rows":1000}
+{"snapshot_join_ms":2580,"merged":1000,"identical":true}

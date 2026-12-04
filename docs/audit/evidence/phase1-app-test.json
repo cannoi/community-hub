@@ -1,0 +1,146 @@
+{
+  "started_at": "2026-11-30T10:47:21.340Z",
+  "port": 3180,
+  "checks": {
+    "health": {
+      "status": 200,
+      "body": {
+        "status": "ok",
+        "role": "community-hub",
+        "timestamp": "2026-11-30T10:47:22.703Z",
+        "version": "2.4.5",
+        "uptime_s": 1,
+        "services": {
+          "presence_directory": true,
+          "p2p_enabled": true,
+          "p2p_state": "running",
+          "p2p_ws_gateway": true
+        }
+      },
+      "headers": {
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src https://www.youtube-nocookie.com https://player.vimeo.com https://www.tiktok.com",
+        "xfo": "DENY",
+        "xcto": "nosniff",
+        "coop": "same-origin",
+        "corp": "same-origin",
+        "referrer": "same-origin",
+        "hsts": null
+      }
+    },
+    "initial_session": {
+      "status": 200,
+      "setup_required": true,
+      "version": "2.4.5",
+      "net_kind": "p2p",
+      "peer_id": "12D3KooWGYgZQdBdEhjLMsZhVSiP2hRUr9cVnzTw8MkvqpZnxMT9"
+    },
+    "setup": {
+      "status": 200,
+      "account_id": "hub1_5dyzog6moledmfb3euuz4fyme6jcwbsit64qn4kw3l7kjbrjvhta",
+      "has_cookie": true
+    },
+    "csrf_enforcement": {
+      "wrong_token": {
+        "status": 403,
+        "code": "E_CSRF"
+      },
+      "missing_token": {
+        "status": 403,
+        "code": "E_CSRF"
+      },
+      "cross_origin": {
+        "status": 403,
+        "code": "E_CSRF"
+      }
+    },
+    "auth_cycle": {
+      "logout": 200,
+      "bad_login": {
+        "status": 401,
+        "code": "E_BAD_CREDENTIALS"
+      },
+      "good_login": {
+        "status": 200,
+        "user": "alice"
+      }
+    },
+    "registration_rbac": {
+      "bob_reg": 200,
+      "carol_reg": 200,
+      "non_owner_admin_status": 403,
+      "non_owner_admin_code": "E_FORBIDDEN"
+    },
+    "social_and_privacy": {
+      "public_create": 201,
+      "edit": 200,
+      "reply": 201,
+      "like": 200,
+      "bookmark": 200,
+      "delete": 200,
+      "alice_notifications_count": 3,
+      "carol_sees_followers_in_feed": false,
+      "carol_sees_secret_in_search": 0,
+      "carol_direct_followers_post_status": 404,
+      "bob_follower_direct_status": 200,
+      "bob_reads_alice_private_status": 404
+    },
+    "groups": {
+      "create_status": 200,
+      "group_id": 1,
+      "post_status": 200,
+      "stranger_read_private_group_status": 404
+    },
+    "media_and_fileshare": {
+      "upload_status": 200,
+      "media_get_status": 200,
+      "fileshare_create": 201,
+      "fileshare_id": "qGT9yccTeVbv",
+      "fileshare_download_by_bob": 200,
+      "fileshare_count_after_dl": 1
+    },
+    "dm_e2ee": {
+      "send_status": 201,
+      "bob_received_count": 1,
+      "bob_decrypted_match": true
+    },
+    "webrtc_local_signaling": {
+      "offer_status": 200,
+      "poll_status": 200,
+      "signals_received": 1
+    },
+    "ai_and_feedback": {
+      "ai_en_status": 200,
+      "ai_en_reply_preview": "Private messages are not available yet: they need audited end-to-end encryption and I will not pretend ordinary encryption is end-to-end. Use public or followers-only posts meanwhile.",
+      "ai_vi_status": 200,
+      "ai_vi_reply_preview": "Community Hub được thiết kế để tự cấu hình mạng: bootstrap tích hợp và trao đổi peer tự chạy nền. Hầu hết người dùng không cần thêm peer hay sửa tham số mạng. Mục Mạng lưới chủ yếu hiển thị trạng thái kết nối và hỗ trợ xử lý sự cố nâng cao ",
+      "feedback_cfg_keys": [
+        "enabled",
+        "hubId",
+        "appId",
+        "appName",
+        "version"
+      ],
+      "leaks_ingest_token": false
+    },
+    "explore_network_backup": {
+      "explore_status": 200,
+      "explore_state": "offline",
+      "explore_items": 0,
+      "sync_enabled": true,
+      "p2p_state": "OFFLINE",
+      "diag_status": 200,
+      "backup_status": 200,
+      "backup_counts": {
+        "posts": 6,
+        "media": 1,
+        "events": 10
+      }
+    },
+    "restart_persistence": {
+      "login_after_restart": true,
+      "edited_post_persisted": true,
+      "deleted_post_stayed_deleted": true,
+      "dm_persisted": true
+    }
+  }
+}

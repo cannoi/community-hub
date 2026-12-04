@@ -1,0 +1,263 @@
+not ok 6 - Zero-config default: P2P is ON without any setting, the Hub still works and the UI-facing state is honest
+  ---
+  duration_ms: 33.841064
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/net-adapter.test.js:55:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    'https' !== 'p2p'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'p2p'
+  actual: 'https'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/net-adapter.test.js:58:12)
+not ok 49 - GATE delta: a second ledger sync transfers nothing; a new post transfers exactly that post; resume after offline continues from the cursor
+  ---
+  duration_ms: 308.678824
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:56:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    0 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:61:37)
+not ok 54 - GATE tombstone (ledger): a post deleted while the replica was offline is deleted after it returns, stays deleted through reindex and stale re-delivery
+  ---
+  duration_ms: 166.287868
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:114:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(evId)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:116:216)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+not ok 55 - GATE divergence (ledger): a tampered event row is detected, restored from a peer, and the corrupt original is quarantined (never deleted)
+  ---
+  duration_ms: 153.012487
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:129:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(row)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:131:117)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+not ok 56 - self-healing never gives up silently and never deletes: unrecoverable corruption stays OPEN with back-off, then heals when a peer returns
+  ---
+  duration_ms: 158.543507
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:141:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'lid')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:143:153)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: GATE divergence (view): a posts row that disagrees with the ledger is detected and rebuilt by reindex; original events are untouched
+not ok 57 - GATE divergence (view): a posts row that disagrees with the ledger is detected and rebuilt by reindex; original events are untouched
+  ---
+  duration_ms: 148.983014
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:153:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'event_id')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:156:77)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: GATE divergence (cache): corrupt or resurrected discovery-cache rows are found and dropped; the cache is derived so nothing original is lost
+not ok 59 - GATE divergence (anti-entropy): events a restored peer handed out below our cursor are found by comparing heads and fetched exactly
+  ---
+  duration_ms: 158.523426
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:174:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    0 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:181:10)
+not ok 60 - anti-entropy runs by itself after a sync that follows a failure (peer back from offline) and repairs a skipped range without any operator action
+  ---
+  duration_ms: 6166.924317
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:185:1'
+  failureType: 'testCodeFailure'
+  error: 'waitFor timed out after 6000ms'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    waitFor (/tmp/hub-audit-baseline/tests/helpers.js:83:9)
+    async TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:190:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: anti-entropy: a head that disagrees at the same sequence is recorded; malformed heads and actors outside our scope are ignored
+not ok 61 - anti-entropy: a head that disagrees at the same sequence is recorded; malformed heads and actors outside our scope are ignored
+  ---
+  duration_ms: 138.251802
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:193:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'forks')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:198:20)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: self-healing: sync gaps that stay open are filled through a healthy peer; stale-gap detection respects its threshold
+not ok 62 - self-healing: sync gaps that stay open are filled through a healthy peer; stale-gap detection respects its threshold
+  ---
+  duration_ms: 179.466729
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:203:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'last_seq')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:206:44)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: self-healing: an abusive peer is quarantined (content sync really paused, even for a trusted peer), reversible after the cool-down
+not ok 63 - self-healing: an abusive peer is quarantined (content sync really paused, even for a trusted peer), reversible after the cool-down
+  ---
+  duration_ms: 164.527483
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:213:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    caught up exactly after release
+    
+    0 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:221:36)
+not ok 74 - event repair only accepts a replacement that verifies and fits our chain: forged copies are refused, the row stays untouched, nothing is lost
+  ---
+  duration_ms: 144.4274
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:358:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'lid')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:360:177)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: audit detects a broken chain (a missing predecessor), reports it as critical, and loses nothing
+not ok 75 - audit detects a broken chain (a missing predecessor), reports it as critical, and loses nothing
+  ---
+  duration_ms: 146.45795
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:366:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'lid')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/p2p-delta-sync-healing.test.js:368:181)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: content acceptance: a deleted post is refused even when handed straight to _accept, and a holder that does not declare itself a replica is ignored
+not ok 79 - Docker build verifies the GossipSub runtime export
+  ---
+  duration_ms: 1.739443
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/p2p-dependency-manifest.test.js:13:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /import\('@libp2p\/gossipsub'\)/. Input:
+    
+    '# syntax=docker/dockerfile:1\n' +
+      '# Community Hub 2.4.5 — default production image (libp2p stack included).\n' +
+      '# Built from Node 22 (required for built-in node:sqlite).\n' +
+      '#   docker build -t community-hub:local .\n' +
+      '# Never run `npm install` inside a running container. P2P stays on by default (P2P_ENABLED=true).\n' +
+      '# The build generates and validates a complete lockfile from the exact direct pins before npm ci.\n' +
+      '\n' +
+      'FROM node:22-slim AS deps\n' +
+      'WORKDIR /app\n' +
+not ok 247 - Release hygiene: no secrets, keys or tokens are shipped; version strings agree
+  ---
+  duration_ms: 32.849749
+  type: 'test'
+  location: '/tmp/hub-audit-baseline/tests/phase8-load-solohost.test.js:23:1'
+  failureType: 'testCodeFailure'
+  error: 'no .env / data directory in the release tree'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/tmp/hub-audit-baseline/tests/phase8-load-solohost.test.js:26:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+# tests 260
+# suites 0
+# pass 244
+# fail 15
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 133193.906968
